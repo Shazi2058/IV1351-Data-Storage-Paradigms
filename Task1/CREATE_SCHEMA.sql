@@ -1,3 +1,7 @@
+/*
+CREATE_SCHEMA.sql
+This file written 2026 by Muhammad Shahwaiz Abbasi, Samat Chowdhury and Husien Jewad
+*/
 SET search_path TO public;
 
 -- Clear before creating the tables in case there is any scratch data and to prevent bugs and errors.
