@@ -270,7 +270,7 @@ SELECT
     e.employee_id,
     e.name,
     ci.period,
-    COUNT(DISTINCT ci.course_instance_id) AS no_of_courses
+    COUNT(DISTINCT ci.course_instance_id) AS number_of_courses
 FROM employee e
 JOIN teaching_allocation ta ON ta.employee_id = e.employee_id
 JOIN course_instance ci ON ci.course_instance_id = ta.course_instance_id
@@ -287,7 +287,7 @@ SELECT
     e.employee_id,
     e.name,
     ci.period,
-    COUNT(DISTINCT ci.course_instance_id) AS no_of_courses
+    COUNT(DISTINCT ci.course_instance_id) AS number_of_courses
 FROM employee e
 JOIN teaching_allocation ta ON ta.employee_id = e.employee_id
 JOIN course_instance ci ON ci.course_instance_id = ta.course_instance_id
