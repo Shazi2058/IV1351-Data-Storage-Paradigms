@@ -345,8 +345,7 @@ WHERE ta.employee_id = 100
 AND ci.year = 2026
 GROUP BY ci.period, cl.course_code, ci.course_instance_id;
 
--- W4
- Course instances where planned and allocated hours differ by more than 15% (3 times/day)
+-- W4 Course instances where planned and allocated hours differ by more than 15% (3 times/day)
 -- Planned and allocated hours are summed SEPARATELY in two subqueries and joined afterwards (joining first would multiply rows)
 EXPLAIN (ANALYZE, BUFFERS)
 WITH planned AS (
